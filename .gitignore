@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.local
+**/.env
+**/.env.local
+
+# OS
+**/.DS_Store
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+**/.venv/
+
+# agentcore CLI internals
+agentcore/.cache/
+agentcore/.cli/logs/
+agentcore/.cli/traces/
+!agentcore/.cli/deployed-state.json
+
+# CDK build artifacts
+agentcore/cdk/node_modules/
+agentcore/cdk/cdk.out/
+
+# Bundled deployment staging (copied dependency source)
+agentcore/EricaAgent/staging/

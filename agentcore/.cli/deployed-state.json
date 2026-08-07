@@ -1,0 +1,17 @@
+{
+  "targets": {
+    "default": {
+      "resources": {
+        "runtimes": {
+          "EricaAgent": {
+            "runtimeId": "EricaAgent_EricaAgent-3fyMzhEtAt",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-east-1:804827034753:runtime/EricaAgent_EricaAgent-3fyMzhEtAt",
+            "roleArn": "arn:aws:iam::804827034753:role/AgentCore-EricaAgent-defa-ApplicationAgentEricaAgen-zNxn3Jx7hSfH"
+          }
+        },
+        "stackName": "AgentCore-EricaAgent-default",
+        "deployHash": "f5cff279650c881f"
+      }
+    }
+  }
+}

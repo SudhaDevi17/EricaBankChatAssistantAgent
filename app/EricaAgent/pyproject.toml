@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "EricaAgent"
+version = "0.1.0"
+description = "AgentCore Runtime Application using LangChain/LangGraph"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aws-opentelemetry-distro",
+    "opentelemetry-instrumentation-langchain >= 0.59.0",
+    "langgraph >= 1.0.2",
+    "langchain-mcp-adapters >= 0.2.0",
+    "langchain >= 1.0.3",
+    "bedrock-agentcore >= 1.8.0",
+    "botocore[crt] >= 1.35.0",
+    "langchain-google-genai >= 3.0.3",
+    "google-genai >= 1.0.0, < 2.0.0",
+    "redis>=8.1.0",
+    "python-dotenv>=1.2.2",
+    "mcp>=1.24,<2",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
